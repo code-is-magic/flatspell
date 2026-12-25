@@ -147,7 +147,7 @@ Web and release builds show a compact readout on **F3**.
 | Build, test, upgrade dependencies, update Copier, open a PR | [Development guide](docs/development.md) |
 | Test real WebGL input and pixels | [Browser checks](docs/browser-test.md) |
 | Install a tested local release | [Deployment](docs/deploy.md) |
-| See planned changes or file an idea | [Roadmap](https://github.com/Richard-Lynch/flatspell/issues/22) |
+| See planned changes or file an idea | [Roadmap](https://github.com/code-is-magic/flatspell/issues/22) |
 | Find the project entrypoints | [Repository map](REPO.md) · [Agent instructions](AGENTS.md) |
 
 Every operation starts with `make`. Run `make check` for the game and template

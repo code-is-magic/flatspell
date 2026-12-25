@@ -2,7 +2,7 @@
 # Seeded by template-core: yours. Validated frontmatter (a flat YAML subset, one key per line).
 name: flatspell
 summary: "Two tiny friends cross an enchanted apartment in a Rust and Bevy platformer."
-owner: "@Richard-Lynch"
+owner: "@code-is-magic/maintainers"
 stacks: []
 entrypoints: [make]
 ---

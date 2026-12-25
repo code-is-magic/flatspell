@@ -160,7 +160,7 @@ make pr MSG="Add an attic" FILE=logs/pr.md
 make checks
 ```
 
-Use [the issue tracker](https://github.com/Richard-Lynch/flatspell/issues/22)
+Use [the issue tracker](https://github.com/code-is-magic/flatspell/issues/22)
 as the backlog. List work with `make issues` and read an item with
 `make issue-view ISSUE=6`. Add a task with `make issue MSG="..." FILE=logs/item.md`.
 Link related work, scope and checks. Update the roadmap with `make issue-edit`
