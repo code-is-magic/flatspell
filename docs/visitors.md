@@ -60,7 +60,7 @@ the furniture or floor at both texture scales and fractional scroll positions.
 
 ## Reproduce the comparison
 
-Use a full clone with [the v0.1.9 commit](https://github.com/Richard-Lynch/flatspell/commit/81f7125a051028956a8c4db943dbac268caa3591)
+Use a full clone with [the v0.1.9 commit](https://github.com/code-is-magic/flatspell/commit/81f7125a051028956a8c4db943dbac268caa3591)
 in local history. After [setup](development.md#first-run), run the targets
 in order on a desktop with Chrome.
 
