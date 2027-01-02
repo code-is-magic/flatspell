@@ -1,10 +1,12 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
-_commit: v2.5.0
+_commit: v2.15.0
 _src_path: gh:Richard-Lynch/template-core
 admin_bypass: false
+ansible_project: ''
 ask_targets: []
 codeowners: '@code-is-magic/maintainers'
 description: Two tiny flatmates cross an enchanted apartment in a Rust and Bevy platformer.
+idle_stop_minutes: 60
 project_name: flatspell
 repo_owner: code-is-magic
 stacks: []
